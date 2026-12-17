@@ -4,10 +4,10 @@ from mysql import connector
 
 def get_connector():
     conn = connector.connect(
-        user = 'root',
-        password = 'root',
-        host = 'localhost',
-        port = '3306',
+        user = '****',
+        password = '****',
+        host = '*********',
+        port = '****',
         database = 'my_supermarket_db'
     )
 
