@@ -24,7 +24,4 @@ A Python and MySQL-based project developed to manage supermarket operations.
 - Data Analysis using SQL
 
 ### Author
-Pathan Zaid Khan
-
-**GitHub Repository:**  
-https://github.com/PathanZaidKhan0808/Supermarket-Management-System
+**Pathan Zaid Khan**
